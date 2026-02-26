@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weatherly – Smart Weather App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="light">
+
+  <div class="app">
+    <header>
+      <h1>🌤 Weatherly</h1>
+      <button id="themeToggle"><i data-lucide="moon"></i></button>
+    </header>
+
+    <section class="search-section">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button id="searchBtn"><i data-lucide="search"></i></button>
+      <button id="locBtn"><i data-lucide="navigation"></i></button>
+      <button id="themeToggle"><i data-lucide="moon"></i></button>
+    </section>
+
+    <section id="loading" class="skeleton hidden">
+      <div class="card shimmer"></div>
+      <div class="card shimmer"></div>
+    </section>
+
+    <section id="weather" class="weather hidden">
+      <div class="main-weather">
+        <h2 id="cityName"></h2>
+        <div class="temp">
+          <i data-lucide="thermometer"></i>
+          <span id="temp"></span>°C
+        </div>
+        <p id="desc"></p>
+      </div>
+
+      <div class="details">
+        <div><i data-lucide="wind"></i><span id="wind"></span> km/h</div>
+        <div><i data-lucide="droplets"></i><span id="humidity"></span>%</div>
+      </div>
+    </section>
+
+    <section id="forecast" class="forecast"></section>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
